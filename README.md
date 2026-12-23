@@ -6,11 +6,13 @@
 
 **The entire web is your database. Your AI assistant is the query interface.**
 
-A Model Context Protocol server that lets Claude, Cursor, ChatGPT, and any MCP client query structured data from LinkedIn, Instagram, Twitter/X, Reddit, YouTube, SEC EDGAR, Y Combinator, Crunchbase, and any URL on the web — through five universal tools, plus CRM write-back tools.
+Anysite is an MCP server and API that lets your AI agent find B2B leads: companies that just raised or hired, their decision makers and work emails, from 1,000+ live sources.
+
+The MCP server works with Claude, Cursor, ChatGPT, and any MCP client, and gives them structured data from LinkedIn, Instagram, Twitter/X, Reddit, YouTube, SEC EDGAR, Y Combinator, Crunchbase, and any URL on the web — through five universal tools, plus CRM write-back tools.
 
 [![npm version](https://img.shields.io/npm/v/@anysiteio/mcp.svg)](https://www.npmjs.com/package/@anysiteio/mcp)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
-[![Documentation](https://img.shields.io/badge/docs-anysite.io-blue)](https://docs.anysite.io/mcp-server)
+[![Documentation](https://img.shields.io/badge/docs-anysite.io-blue)](https://app.anysite.io/docs/mcp/overview)
 
 </div>
 
@@ -24,7 +26,7 @@ Connect directly to the hosted server at `https://mcp.anysite.io/mcp`. It speaks
 
 #### Step 1: Sign up
 
-Create an account at [anysite.io](https://anysite.io). The `MCP30` promo covers your first month of MCP Unlimited ($30/month, 6 req/min fair-use, no credit counting). Credit-based plans (Starter $49 / Growth $200 / Scale $300 / Pro $549 / Enterprise from $1,199) also include MCP access; see [docs.anysite.io/mcp-server/overview](https://docs.anysite.io/mcp-server/overview).
+Create an account at [app.anysite.io](https://app.anysite.io). MCP plans start at $30/month: a flat price, usage runs in rolling windows, and when a window is full, calls pause until it resets. API plans, from $49/month, use credits and also include MCP access. Current prices: [anysite.io/pricing](https://anysite.io/pricing/). How plans work: [Plans and credits](https://app.anysite.io/docs/plans-and-credits).
 
 #### Step 2: Connect your client
 
@@ -216,8 +218,8 @@ You can install one skill or the whole marketplace. The MCP server connection ab
 ## Local development
 
 ```bash
-git clone https://github.com/anysiteio/anysite-mcp.git
-cd anysite-mcp
+git clone https://github.com/anysiteio/anysite-mcp-server.git
+cd anysite-mcp-server
 npm install
 npm run build:tsc
 ANYSITE_ACCESS_TOKEN=... node build/server.js
